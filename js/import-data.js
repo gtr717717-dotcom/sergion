@@ -52,6 +52,7 @@ window.CT_IMPORT = {
     CT.study('NCT06724029', 'Neurosurgical Outcome Network', 'recruiting', '2022-12-05', '2027-06', 'Fondazione I.R.C.C.S. Istituto Neurologico Carlo Besta', '', ['Aneurysms', 'Arteriovenous Malformations', 'Cavernomas'], 'https://clinicaltrials.gov/study/NCT06724029', '', [])
   ],
   papers: [
+    CT.paper('43142841', 'Adrenergic and cholinergic signaling in the trigeminal ganglion: Evidence from painful trigeminal neuropathy models and a hypothesis for trigeminal neuralgia.', 'Bănică DA, Rusu MC', 'Morphologie : bulletin de l\'Association des anatomistes', '2026', '10.1016/j.morpho.2026.101254', '', '', ['MVD']),
     CT.paper('43139962', 'Clinical significance and treatment strategies of aberrant arteries causing trigeminal neuralgia.', 'Kawano Y, Kaneoka A, Arai Y, Inaji M, Tanaka Y, Maehara T', 'Acta neurochirurgica', '2026', '10.1007/s00701-026-07055-3', '', '', ['MVD']),
     CT.paper('43135550', 'Linear Accelerator (LINAC)-Based Stereotactic Radiosurgery Using a Virtual Cone Technique for Refractory Trigeminal Neuralgia: A Case Series.', 'Puente-Vallejo R, Muhammad Mendoza I', 'Cureus', '2026', '10.7759/cureus.119042', '', '', ['MVD']),
     CT.paper('43134185', 'Remodeling of Trigeminal Neuron Subtypes in Chronic Orofacial Pain.', 'Cook LF, Hu M, Izquierdo D, Yun S, Hall BE, Yamada KM', 'bioRxiv : the preprint server for biology', '2026', '10.64898/2026.11.10.763722', '', '', ['MVD']),
@@ -1050,7 +1051,6 @@ window.CT_IMPORT = {
     CT.paper('40433589', 'Endoscopic Resection of Right Petrous Meningioma Causing Trigeminal Neuralgia: "The Double Crush" Phenomenon.', 'Zaher M, Aguilar-Salinas P, Hussein A, Nakaji P', 'Journal of neurological surgery reports', '2025', '10.1055/a-2599-4419', '', '', ['MVD']),
     CT.paper('40423539', 'Case 337: Venous Vascular Malformation.', 'Mu BH, Galambo F, Al-Ali HW, Dua SG, Dixon CD, Zhang XR', 'Radiology', '2025', '10.1148/radiol.241910', '', '', ['MVD']),
     CT.paper('40420764', 'Gamma Knife Radiosurgery for Intractable Trigeminal Neuralgia - Comparative Study Between Single Versus Two Isocenter Targets.', 'Ahmed K, Kalhoro A, Shibli Z, Hashim A', 'Turkish neurosurgery', '2025', '10.5137/1019-5149.JTN.44110-23.2', '', '', ['MVD']),
-    CT.paper('40418510', 'EEG microstate analysis in trigeminal neuralgia: identifying potential biomarkers for enhanced diagnostic accuracy.', 'Lashaki RA, Raeisi Z, Sodagartojgi A, Abedi Lomer F, Aghdaei E, Najafzadeh H', 'Acta neurologica Belgica', '2025', '10.1007/s13760-025-02812-0', '', '', ['MVD']),
-    CT.paper('40418364', 'Correction to: Radiation exposure and safety in low-dose CT-guided glycerol rhizotomy for trigeminal Neuralgia outside the operating room.', 'Dostal J, Baxa J, Stepankova J, Seidl M, Mracek J, Lavicka P', 'Acta neurochirurgica', '2025', '10.1007/s00701-025-06571-y', '', '', ['MVD'])
+    CT.paper('40418510', 'EEG microstate analysis in trigeminal neuralgia: identifying potential biomarkers for enhanced diagnostic accuracy.', 'Lashaki RA, Raeisi Z, Sodagartojgi A, Abedi Lomer F, Aghdaei E, Najafzadeh H', 'Acta neurologica Belgica', '2025', '10.1007/s13760-025-02812-0', '', '', ['MVD'])
   ]
 };
